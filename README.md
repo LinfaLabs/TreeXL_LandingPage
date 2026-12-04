@@ -37,7 +37,7 @@ TreeXL is available on the Microsoft Store.
 ✅ Automatic updates through Microsoft Store  
 ✅ Safe MSIX installation with clean uninstall  
 
-«Download TreeXL from the Microsoft Store https://apps.microsoft.com/detail/9n3bn8k48qtp»
+https://apps.microsoft.com/detail/9n3bn8k48qtp
 
 ---
 
